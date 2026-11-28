@@ -47,7 +47,7 @@ Alongside engineering, I contribute through technical publications, peer-reviewe
 - **Program Committee Member** — MIWAI 2026
 - **Program Committee Member** — IC-SQITS 2026
 - **Reviewer** — IC-SQITS 2026
-- **Invited Reviewer** — ICMACC 2026
+- **Peer Reviewer** — ICACCM 2026 (Certificate of Appreciation received)
 - **External Reviewer / Subreviewer** — GAISS 2026
 - **Author** — *Building Reliable AI Systems*, forthcoming from Apress
 
@@ -403,9 +403,9 @@ Reviewer for research involving:
 
 ---
 
-### ICMACC 2026
+### ICACCM 2026
 
-Invited Reviewer for the 2026 International Conference on Advances in Computing, Communication and Materials.
+Peer Reviewer for the 4th International Conference on Advances in Computing, Communication and Materials, held November 19–20, 2026, at Tulas University, Dehradun, India. **Status:** Completed reviewer service; Certificate of Appreciation received.
 
 Review responsibilities include evaluation of:
 
