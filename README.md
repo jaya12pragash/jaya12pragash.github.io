@@ -29,7 +29,7 @@ Alongside engineering, I contribute through technical publications, peer-reviewe
 # 🚀 Current Highlights
 
 - **IEEE C/S2ESC P730 Support Team Lead / Subgroup ExCom Member** — Research, Experimentation & Adoption Subgroup
-- **TAIIS 2026 Workshop** — Paper 18 accepted for presentation; planned CEUR-WS proceedings, indexing not guaranteed
+- **TAIIS 2026 Workshop** — Paper 18 presentation completed; awaiting planned CEUR-WS publication and indexing (not guaranteed)
 - **ICAIC 2027** — Acceptance email received; specific paper title/ID confirmation pending
 
 - **Technical Program Committee Member** — IEEE HOST 2027 (Winter Cycle)
@@ -209,7 +209,7 @@ Research areas:
 
 **Residual-Based Diagnostic Triage for Industrial IoT Network-Flow Anomaly Detection: A Chronological WUSTL-IIoT-2021 Evaluation**
 
-**Status:** Accepted for workshop presentation, December 3–5, 2026, Taichung, Taiwan. Proposed CEUR Workshop Proceedings publication subject to final requirements; Scopus indexing of the individual paper is not guaranteed.
+**Status:** Presentation completed at TAIIS 2026, December 3–5, 2026, Taichung, Taiwan. Awaiting planned CEUR Workshop Proceedings publication and indexing; indexing is not guaranteed.
 
 ---
 
@@ -257,6 +257,10 @@ Participated in the IEEE Reliability Society workshop at Virginia Tech, Alexandr
 ---
 
 ## Conference Organizing Leadership
+
+### ICCCN 2027 — Resilience and Assurance for AI-Native Networks (AINet 2027)
+
+**Role:** Workshop Program Co-Chair. Approved workshop at ICCCN 2027, July 12–15, 2027, Rome, Italy. Program Co-Chair, alongside Prof. Nirmala Shenoy (Rochester Institute of Technology); supporting technical program planning and committee coordination.
 
 ### Trenton Computer Festival (TCF) — 2027 Revival
 
