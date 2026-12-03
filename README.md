@@ -246,11 +246,11 @@ Participated in the IEEE Reliability Society workshop at Virginia Tech, Alexandr
 **Status:** Confirmed, 6–7 p.m. ET.  
 **Official IEEE event:** https://events.vtools.ieee.org/m/588940
 
-### IEEE Reliability Magazine — Accepted Article
+### IEEE Reliability Magazine — Published Article
 
 **Engineering Trustworthy Data for Reliable AI Systems**
 
-**Status:** Accepted; DOI assigned by IEEE Publishing Operations. Publication and indexing are not yet claimed.
+**Status:** Published online in IEEE Reliability Magazine. External database indexing not yet verified.
 
 **DOI:** [10.1109/MRL.2026.3745337](https://doi.org/10.1109/MRL.2026.3745337)
 
