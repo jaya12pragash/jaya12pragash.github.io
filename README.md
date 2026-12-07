@@ -458,6 +458,16 @@ Both engagements have been delivered.
 
 ## Technical Talks & Workshops
 
+### IEEE Workshop on Engineering Intelligent Autonomy
+
+**Talk:** Engineering Reliable Agentic AI: Guardrails, Human Approval, and Outcome Verification
+
+**Status:** Confirmed speaker; listed in the official workshop agenda.  
+**Scheduled slot:** 2:40–3:05 p.m. · WebEx
+
+[Workshop website](https://ieeegenaiautomation.org/) · [IEEE vTools event](https://events.vtools.ieee.org/m/593995)
+
+
 ### IEEE Workshop on AI-Native Networking, Resilience and Forensics — October 24, 2026
 
 **Talk:** Keeping Distributed AI Inference Reliable Under Overload: Deadline-Aware Backpressure and Adaptive Load Shedding
