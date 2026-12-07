@@ -462,8 +462,8 @@ Both engagements have been delivered.
 
 **Talk:** Engineering Reliable Agentic AI: Guardrails, Human Approval, and Outcome Verification
 
-**Status:** Confirmed speaker; listed in the official workshop agenda.  
-**Scheduled slot:** 2:40–3:05 p.m. · WebEx
+**Status:** Presentation completed; speaker listed in the official workshop agenda.  
+**Presentation slot:** 2:40–3:05 p.m. · WebEx
 
 [Workshop website](https://ieeegenaiautomation.org/) · [IEEE vTools event](https://events.vtools.ieee.org/m/593995)
 
