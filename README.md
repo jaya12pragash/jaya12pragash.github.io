@@ -39,7 +39,7 @@ Alongside engineering, I contribute through technical publications, peer-reviewe
 - **ICAIC 2027 Reviewer**
 - **AISRI 2026 Reviewer Service** — Completed
 - **IEEE Xplore Published Author** — IEEE SmartCloud 2026
-- **Accepted Paper** — IC-SQITS 2026
+- **Presented Paper** — IC-SQITS 2026 (December 10, 2026; awaiting publication and indexing)
 - **Accepted Paper** — AISRI 2026 (Awaiting Indexing)
 - **IEEE Xplore Published Paper** — Cyber-AI 2026 (Document 11755196)
 - **IEEE Xplore Published Paper** — GAISS 2026 ([DOI 10.1109/GAISS66401.2026.11779722](https://doi.org/10.1109/GAISS66401.2026.11779722))
@@ -127,7 +127,7 @@ Research areas:
 
 **Weight-Only Spectral Detection of Neural Network Overfitting Using Random Matrix Theory**
 
-**Status:** Accepted
+**Status:** Presented December 10, 2026; accepted for proceedings, awaiting publication and indexing.
 
 Conference:
 
