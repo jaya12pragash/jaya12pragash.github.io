@@ -239,7 +239,7 @@ Participated in the IEEE Reliability Society workshop at Virginia Tech, Alexandr
 
 ### IEEE Reliability Society Webinar — When AI Writes Code: Who Owns Reliability?
 **Subtitle:** Building Trustworthy Software Systems in the AI Engineering Era.  
-**Status:** Confirmed IEEE Reliability Society webinar for December 18, 2026, 10:00–11:00 a.m. (time zone not verified). December 14 dry run confirmed. Coordinated by Matthew Hu and Loretta Arellano. Public registration/event listing pending.
+**Status:** Delivered on December 18, 2026, covering reliability ownership in AI-generated software and practical engineering approaches across reactive, proactive, predictive, and robust reliability. Coordinated by Matthew Hu and Loretta Arellano.
 
 ### IEEE New Hampshire AI Webinar — December 17, 2026
 **Talk:** Engineering Reliable AI Agents: Governance, Guardrails, and Operational Resilience.  
