@@ -86,6 +86,16 @@ Topics include:
 
 ---
 
+# Book Proposal Under Review
+
+## What Every Engineer Should Know About AI-Assisted Software Engineering
+
+**Publisher / series:** CRC Press — What Every Engineer Should Know.
+
+**Status:** Proposal under review. Book proposal submitted for the CRC Press What Every Engineer Should Know series, associated with series editor Phil Laplante. The proposed book focuses on practical engineering practices for designing, verifying, and maintaining software with AI-assisted development. Proposal under review; no publishing contract or acceptance is claimed.
+
+---
+
 # Contributed Book Chapters
 
 ### Springer — Advancing Autonomous Sustainability
