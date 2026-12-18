@@ -243,7 +243,7 @@ Participated in the IEEE Reliability Society workshop at Virginia Tech, Alexandr
 
 ### IEEE New Hampshire AI Webinar — December 17, 2026
 **Talk:** Engineering Reliable AI Agents: Governance, Guardrails, and Operational Resilience.  
-**Status:** Confirmed, 6–7 p.m. ET.  
+**Status:** Delivered — presentation completed, 6–7 p.m. ET.  
 **Official IEEE event:** https://events.vtools.ieee.org/m/588940
 
 ### IEEE Reliability Magazine — Published Article
