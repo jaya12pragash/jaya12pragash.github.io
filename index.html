@@ -351,6 +351,65 @@
         padding: 24px 20px;
       }
     }
+
+    .impact-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .impact-card {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      padding: 20px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--surface-alt);
+      color: var(--text);
+      text-decoration: none;
+      transition: border-color .15s, box-shadow .15s;
+    }
+
+    .impact-card:hover,
+    .impact-card:focus-visible {
+      border-color: var(--primary);
+      box-shadow: 0 3px 12px rgba(11, 102, 195, .10);
+      outline-offset: 3px;
+    }
+
+    .impact-card .stat {
+      font-size: 2.55rem;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .impact-card h3 {
+      margin: 4px 0 8px;
+      font-size: 1.05rem;
+    }
+
+    .impact-card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: .9rem;
+      line-height: 1.55;
+    }
+
+    .impact-note {
+      color: var(--muted);
+      font-size: .87rem;
+      margin: 15px 0 0;
+    }
+
+    @media (max-width: 700px) {
+      .impact-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+      .impact-card { padding: 14px; }
+      .impact-card .stat { font-size: 2.1rem; }
+    }
+
+    @media (max-width: 370px) {
+      .impact-grid { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
 
@@ -414,6 +473,44 @@
       </div>
     </section>
 
+
+
+    <section class="section" id="professional-impact" aria-labelledby="impact-heading">
+      <h2 id="impact-heading">Professional Impact at a Glance</h2>
+      <div class="impact-grid">
+        <a class="impact-card" href="talks.html">
+          <div class="stat">5</div>
+          <h3>Technical Talks Delivered</h3>
+          <p>IEEE webinars and workshops, ACM lightning talk and university guest lecture.</p>
+        </a>
+        <a class="impact-card" href="service.html">
+          <div class="stat">3</div>
+          <h3>Co-Chair Roles</h3>
+          <p>Cyber-AI session co-chair, ICCCN AINet program co-chair and TCF co-chair (planning).</p>
+        </a>
+        <a class="impact-card" href="talks.html">
+          <div class="stat">2</div>
+          <h3>Completed Paper Presentations</h3>
+          <p>IC-SQITS and TAIIS 2026; proceedings publication and indexing pending.</p>
+        </a>
+        <a class="impact-card" href="#research">
+          <div class="stat">6</div>
+          <h3>Research Papers</h3>
+          <p>3 published in IEEE Xplore, 2 awaiting proceedings and 1 conditionally accepted.</p>
+        </a>
+        <a class="impact-card" href="service.html">
+          <div class="stat">4</div>
+          <h3>Program Committee Roles</h3>
+          <p>IEEE HOST, IEEE BigData, IC-SQITS and MIWAI.</p>
+        </a>
+        <a class="impact-card" href="#book">
+          <div class="stat">1</div>
+          <h3>Authored Book</h3>
+          <p>Forthcoming from Apress, plus 2 contributed book chapters submitted.</p>
+        </a>
+      </div>
+      <p class="impact-note">Portfolio counts as of December 17, 2026. Talks exclude paper presentations; research counts exclude the separate IEEE Reliability Magazine article and the ICAIC 2027 paper whose specific acceptance is awaiting confirmation.</p>
+    </section>
 
     <section class="section" id="about">
 
@@ -513,10 +610,10 @@
         </div>
 
         <div class="card">
-          <div class="stat">3+</div>
+          <div class="stat">4</div>
           <h3>Program Committee Roles</h3>
           <p>
-            Program Committee service across MIWAI 2026,
+            Program Committee service across IEEE HOST 2027, MIWAI 2026,
             IC-SQITS 2026, and IEEE BigData 2026.
           </p>
         </div>
