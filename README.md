@@ -92,7 +92,7 @@ Topics include:
 
 **Publisher / series:** CRC Press — What Every Engineer Should Know.
 
-**Status:** Proposal under review. Book proposal submitted for the CRC Press What Every Engineer Should Know series, associated with series editor Phil Laplante. The proposed book focuses on practical engineering practices for designing, verifying, and maintaining software with AI-assisted development. Proposal under review; no publishing contract or acceptance is claimed.
+**Status:** Forwarded for editorial review. Book proposal for the CRC Press What Every Engineer Should Know series, forwarded by series editor Prof. Phillip Laplante to the publisher's editorial team by December 19, 2026. The proposed book focuses on practical engineering practices for designing, verifying, and maintaining software with AI-assisted development. Awaiting editorial review and follow-up in the new year; no publishing contract or acceptance is claimed.
 
 ---
 
@@ -467,6 +467,14 @@ Both engagements have been delivered.
 ---
 
 ## Technical Talks & Workshops
+
+### SAIQ 2026 — December 21, 2026
+
+**Talk:** Trustworthy Data for Secure AI Systems
+
+**Status:** Confirmed upcoming expert/invited talk. International Symposium on Secure AI and Quantum Technologies (SAIQ 2026), hosted at Asia University, Taichung, Taiwan. Scheduled expert/invited talk on December 21, 2026 (Taiwan time), delivered online via Microsoft Teams.
+
+[Official symposium programme](https://ccri-au.github.io/SAIQ/)
 
 ### IEEE Workshop on Engineering Intelligent Autonomy
 
