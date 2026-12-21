@@ -472,7 +472,7 @@ Both engagements have been delivered.
 
 **Talk:** Trustworthy Data for Secure AI Systems
 
-**Status:** Confirmed upcoming expert/invited talk. International Symposium on Secure AI and Quantum Technologies (SAIQ 2026), hosted at Asia University, Taichung, Taiwan. Scheduled expert/invited talk on December 21, 2026 (Taiwan time), delivered online via Microsoft Teams.
+**Status:** Delivered — invited presentation completed. International Symposium on Secure AI and Quantum Technologies (SAIQ 2026), hosted at Asia University, Taichung, Taiwan. Invited talk delivered online via Microsoft Teams on December 21, 2026 (Taiwan time), addressing trustworthy data, evidence-based AI decisions, and runtime safeguards.
 
 [Official symposium programme](https://ccri-au.github.io/SAIQ/)
 
