@@ -28,19 +28,23 @@ Alongside engineering, I contribute through technical publications, peer-reviewe
 
 # 🚀 Current Highlights
 
+- **Four published IEEE scholarly works** — SmartCloud, Cyber-AI, GAISS and IEEE Reliability Magazine.
+- **MIT Solve judge** — 14 evaluations completed; **AAAI-27 AgenticSE reviewer** — three reviews completed; **ICASSP 2027 reviewer** — ten reviews completed.
+- **NISTIR research collaboration** — invited coauthor, research in progress; report not yet published.
+
 - **IEEE C/S2ESC P730 Support Team Lead / Subgroup ExCom Member** — Research, Experimentation & Adoption Subgroup
 - **TAIIS 2026 Workshop** — Paper 18 presentation completed; awaiting planned CEUR-WS publication and indexing (not guaranteed)
 - **ICAIC 2027** — Acceptance email received; specific paper title/ID confirmation pending
 
 - **Technical Program Committee Member** — IEEE HOST 2027 (Winter Cycle)
 - **IEEE Senior Member**
-- **Session Co-Chair** — Cyber-AI 2026
-- **IEEE Access Reviewer** — 4 manuscripts reviewed
+- **Technical Session Chair** — Cyber-AI 2026 (completed); **Technical Session 8 Co-Chair** — TAIIS 2026 (completed)
+- **IEEE Access Reviewer** — 3 documented completed reviews
 - **ICAIC 2027 Reviewer**
 - **AISRI 2026 Reviewer Service** — Completed
 - **IEEE Xplore Published Author** — IEEE SmartCloud 2026
 - **Presented Paper** — IC-SQITS 2026 (December 10, 2026; awaiting publication and indexing)
-- **Accepted Paper** — AISRI 2026 (Awaiting Indexing)
+- **Conditionally Accepted Paper** — AISRI 2026 (revised-manuscript evaluation pending)
 - **IEEE Xplore Published Paper** — Cyber-AI 2026 (Document 11755196)
 - **IEEE Xplore Published Paper** — GAISS 2026 ([DOI 10.1109/GAISS66401.2026.11779722](https://doi.org/10.1109/GAISS66401.2026.11779722))
 - **Program Committee Member** — IEEE BigData 2026
@@ -67,7 +71,7 @@ This senior-grade recognition reflects significant professional experience, tech
 
 **ISBN:** 979-8-8688-3409-7
 
-Currently under contract with **Apress**.
+Under contract with **Apress (Springer Nature)**; proof corrections completed December 2026, publication forthcoming.
 
 The book focuses on practical engineering approaches for designing, deploying, operating, securing, and governing reliable enterprise AI systems.
 
@@ -110,6 +114,8 @@ Topics include:
 
 ## Published
 
+Four published IEEE works (SmartCloud, Cyber-AI, GAISS, IEEE Reliability Magazine). Google Scholar snapshot, December 22, 2026: 1 citation, h-index 1, i10-index 0.
+
 ### IEEE SmartCloud 2026
 
 **The Hidden Cost of AI Systems: Latency Amplification, Retries, and Cascading Failures in Production**
@@ -131,7 +137,7 @@ Research areas:
 
 ---
 
-## Accepted
+## Presented · Proceedings Pending
 
 ### IC-SQITS 2026
 
@@ -155,6 +161,8 @@ Research areas:
 - Deep Learning
 
 ---
+
+## Additional Published IEEE Research
 
 ### Cyber-AI 2026
 
@@ -198,9 +206,7 @@ Research areas:
 
 **Policy-Driven Runtime Governance for Secure and Trustworthy Enterprise Agentic AI**
 
-**Status:** Accepted — Awaiting Proceedings Indexing
-
-Accepted for presentation and publication. Proceedings indexing is pending.
+**Status:** Conditional acceptance; evaluation of revised manuscript, final acceptance and publication pending.
 
 Research areas:
 
@@ -294,15 +300,21 @@ Responsibilities: lead the support team and shape research priorities; work with
 
 ---
 
+## Research Collaboration & Standards
+
+**NISTIR research collaboration:** Invited research coauthor for an in-development NISTIR project on software fault injection and testing of SI agents. Experimental outline and tools overview contributed; research ongoing. Publication anticipated in late 2027; not yet published.
+
+**IEEE P730:** Contributed AI-assisted software quality assurance and traceability experiments and review protocols. Standards work ongoing.
+
 ## Innovation Judging & AAAI Workshop Reviewing
 
-### MIT Solve — 2027 Global Challenges
+### MIT Solve — Global Economic Prosperity Challenge
 
-**Role:** Selected Judge. Assigned solution evaluations begin November 23, 2026. Judging completion is not yet claimed.
+**Role:** Judge, Global Economic Prosperity Challenge. Completed scoring of 14 assigned solutions, documented December 2026.
 
 ### AAAI-27 — Agentic Software Engineering Workshop (AgenticSE)
 
-**Role:** Review Committee Member. [OpenReview](https://openreview.net/) assignments issued; review deadline November 29, 2026. Completion is not yet claimed.
+**Role:** Program Committee reviewer. Three reviews completed November 23, 2026; organizer appreciation email received.
 
 ---
 
@@ -320,7 +332,7 @@ Completed Senior Member application review-panel service. Received an appreciati
 
 ### IEEE HOST 2027 — Winter Cycle
 
-**Technical Program Committee Member**, IEEE Symposium on Hardware Oriented Security and Trust (HOST 2027), Winter Cycle.
+**Technical Program Committee Member**, IEEE Symposium on Hardware Oriented Security and Trust (HOST 2027), Winter Cycle. Appointment accepted; assigned reviews in progress.
 
 ---
 
@@ -374,13 +386,13 @@ December 10–11, 2026
 
 ### IEEE ICASSP 2027
 
-**Reviewer invitation** — 2027 IEEE International Conference on Acoustics, Speech and Signal Processing, Machine Learning for Signal Processing (ML) technical committee.
+**Completed reviewer** — 10 reviews for the IEEE ICASSP 2027 Machine Learning for Signal Processing track by November 18, 2026.
 
 ---
 
 ### IEEE Access
 
-Reviewer service covering **4 manuscripts** across AI, software systems, cybersecurity, and related technical areas.
+Three documented completed journal reviews in 2026.
 
 ---
 
@@ -398,9 +410,11 @@ Completed assigned peer-review service for AISRI 2026.
 
 ### Cyber-AI 2026
 
-**Session Co-Chair**
+**Technical Session Chair** — completed September 22–25, 2026; Certificate of Appreciation received.
 
-Supported session coordination and technical program delivery for Cyber-AI 2026.
+### TAIIS 2026
+
+Completed Technical Session 8 Co-Chair and reviewer service; certificates received.
 
 ---
 
@@ -453,7 +467,7 @@ External Reviewer / Subreviewer for research involving:
 **Lightning Series with Industry Professionals** · Virtual · **8:00 p.m. ET**  
 **Talk:** Beyond AI-Generated Code: Engineering Reliable AI Systems for Production
 
-### Western New England University — November 12, 2026
+### Western New England University — November 19, 2026
 
 **Status:** Delivered.
 
@@ -481,7 +495,7 @@ Both engagements have been delivered.
 **Talk:** Engineering Reliable Agentic AI: Guardrails, Human Approval, and Outcome Verification
 
 **Status:** Presentation completed; speaker listed in the official workshop agenda.  
-**Presentation slot:** 2:40–3:05 p.m. · WebEx
+**Delivered:** December 7, 2026 · 2:40–3:05 p.m. · WebEx
 
 [Workshop website](https://ieeegenaiautomation.org/) · [IEEE vTools event](https://events.vtools.ieee.org/m/593995)
 
