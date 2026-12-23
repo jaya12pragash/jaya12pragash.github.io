@@ -488,7 +488,7 @@ Both engagements have been delivered.
 
 **Status:** Delivered — invited presentation completed. International Symposium on Secure AI and Quantum Technologies (SAIQ 2026), hosted at Asia University, Taichung, Taiwan. Invited talk delivered online via Microsoft Teams on December 21, 2026 (Taiwan time), addressing trustworthy data, evidence-based AI decisions, and runtime safeguards.
 
-[Official symposium programme](https://ccri-au.github.io/SAIQ/)
+[Official SAIQ speaker listing](https://ccri-au.github.io/SAIQ/#speakers) · [Official symposium programme](https://ccri-au.github.io/SAIQ/)
 
 ### IEEE Workshop on Engineering Intelligent Autonomy
 
@@ -497,7 +497,7 @@ Both engagements have been delivered.
 **Status:** Presentation completed; speaker listed in the official workshop agenda.  
 **Delivered:** December 7, 2026 · 2:40–3:05 p.m. · WebEx
 
-[Workshop website](https://ieeegenaiautomation.org/) · [IEEE vTools event](https://events.vtools.ieee.org/m/593995)
+[Official IEEE workshop speaker and agenda information](https://ieeegenaiautomation.org/) · [IEEE vTools event](https://events.vtools.ieee.org/m/593995)
 
 
 ### IEEE Workshop on AI-Native Networking, Resilience and Forensics — October 24, 2026
